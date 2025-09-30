@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@utility container {
+  padding: 1rem;
+  @variant md {
+    padding: .5rem 10rem;
+  }
+}
